@@ -1,2 +1,2 @@
 # DataCamp-Projects
-Real world data projects - acquired through DataCamp.com
+A repository of real world projects to showcase data analysis skills.
